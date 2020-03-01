@@ -26,11 +26,13 @@
 * `SNS` ~ Social Networking Service 社交网络服务  
 ### 其它
 * `KM` ~ Knowledge Management 知识管理  
-* `Con` ~ Conference 大会  
+* `Con` ~ Conference 大会 
+* `Wok`~ Work 工作 
 * `Wt`~ Writing 写作  
 * `Rd`~ Reading 阅读  
 * `Py` ~ Python  
 * `Hacker` ~ Hacker黑客  
+* `Skl` ~ Skill 技能  
 * `Del` ~ Delete 删除  
 * `upd` ~ update 更新  
 * `chap` ~ chapter 章  
@@ -53,7 +55,6 @@
     * `-4wd3`为 201010 前四周第三天，即 200916  
   * 开课后,为正数  
     * `0wd3` 为 201010 当周第三天，即 201014    
-
 
 
 ## CHANGELOG

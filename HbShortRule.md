@@ -1,5 +1,5 @@
 # 缩写规约
-来源：开智 闪闪
+来源：[开智](https://github.com/OpenMindClub/Share/wiki/HbShortRule)
 
 根据实用情况稍删减。
 
@@ -62,5 +62,5 @@
 
 
 ## CHANGELOG
-
+* 200323 21:05 Reina 增补来源链接
 * 200301 03:09 Reina 创建
